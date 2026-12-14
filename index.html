@@ -1,95 +1,115 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Grupo HM | TV y Radio en vivo</title>
-<meta name="description" content="Grupo HM: televisión y radio en vivo, videos recientes y redes sociales.">
-<meta name="theme-color" content="#0B0B0F">
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grupo HM | TV y Radio en vivo</title>
+  <meta name="description" content="Grupo HM: televisión y radio en vivo, videos recientes y redes sociales.">
+  <meta name="theme-color" content="#0B0B0F">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
 
-<header class="top">
-  <a class="logo" href="#inicio" aria-label="Grupo HM">
-    <img src="img/logo-grupohm.png" alt="Grupo HM" onerror="this.parentNode.classList.add('sin-logo')">
-    <span class="logo-texto">GRUPO <b>HM</b></span>
-  </a>
-  <nav id="menu" aria-label="Principal">
-    <a href="#tv">TV en Vivo</a><a href="#radio">Radio</a><a href="#videos">Videos Recientes</a><a href="#redes">Redes Sociales</a>
-  </nav>
-  <span class="envivo" id="estado-global"><i></i>EN VIVO</span>
-  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
-</header>
+  <header class="top">
+    <a class="logo" href="#inicio" aria-label="Grupo HM">
+      <img src="img/logo-grupohm.png" alt="Grupo HM" onerror="this.parentNode.classList.add('sin-logo')">
+      <span class="logo-texto">GRUPO <b>HM</b></span>
+    </a>
+    <nav id="menu" aria-label="Principal">
+      <a href="#tv">TV en Vivo</a><a href="#radio">Radio</a><a href="#videos">Videos Recientes</a><a href="#redes">Redes
+        Sociales</a>
+    </nav>
+    <span class="envivo" id="estado-global"><i></i>EN VIVO</span>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </header>
 
-<main id="inicio">
-  <section class="hero">
-    <h1>Televisión y radio, <span>siempre contigo</span></h1>
-    <p>Mira nuestra señal de TV, escucha la radio en vivo y no te pierdas lo último de Grupo HM.</p>
-    <div class="hero-btns"><a class="btn" href="#tv">Ver TV en vivo</a><a class="btn ghost" href="#radio">Escuchar radio</a></div>
-  </section>
+  <main id="inicio">
+    <section class="hero">
+      <h1>Televisión y radio, <span>al servicio de Dios y de la patria</span></h1>
+      <p>Mira nuestra señal de TV, escucha la radio en vivo y no te pierdas lo último de Grupo HM.</p>
+      <div class="hero-btns"><a class="btn" href="#tv">Ver TV en vivo</a><a class="btn ghost" href="#radio">Escuchar
+          radio</a></div>
+    </section>
 
-  <section id="tv" class="sec">
-    <div class="sec-head">
-      <span class="logo-mini"><img src="img/logo-tv.png" alt="" onerror="this.parentNode.classList.add('sin-logo')"><em>TV</em></span>
-      <h2>TV en Vivo</h2><span class="envivo" id="tv-badge"><i></i>EN VIVO</span>
-    </div>
-    <div class="tv" id="tv-box">
-      <video id="tv-video" playsinline preload="none"></video>
-      <div class="espera" id="tv-espera">
-        <div class="logo grande"><img src="img/logo-grupohm.png" alt="" onerror="this.parentNode.classList.add('sin-logo')"><span class="logo-texto">GRUPO <b>HM</b></span></div>
-        <p id="tv-msg">Nuestra señal está por comenzar. Vuelve en unos minutos.</p>
+    <section id="tv" class="sec">
+      <div class="sec-head">
+        <span class="logo-mini"><img src="img/logo-tv.png" alt=""
+            onerror="this.parentNode.classList.add('sin-logo')"><em>TV</em></span>
+        <h2>TV en Vivo</h2><span class="envivo" id="tv-badge"><i></i>EN VIVO</span>
       </div>
-      <button class="play-grande" id="tv-play" aria-label="Reproducir TV">▶</button>
-      <div class="controles">
-        <button id="tv-pp" aria-label="Play/Pausa">▶</button>
-        <span class="vol"><button id="tv-mute" aria-label="Silenciar">🔊</button><input type="range" id="tv-vol" min="0" max="1" step="0.05" value="1" aria-label="Volumen TV"></span>
-        <button id="tv-fs" aria-label="Pantalla completa">⛶</button>
+      <div class="tv" id="tv-box">
+        <video id="tv-video" playsinline preload="none"></video>
+        <div class="espera" id="tv-espera">
+          <div class="logo grande"><img src="img/logo-grupohm.png" alt=""
+              onerror="this.parentNode.classList.add('sin-logo')"><span class="logo-texto">GRUPO <b>HM</b></span></div>
+          <p id="tv-msg">Nuestra señal está por comenzar. Vuelve en unos minutos.</p>
+        </div>
+        <button class="play-grande" id="tv-play" aria-label="Reproducir TV">▶</button>
+        <div class="controles">
+          <button id="tv-pp" aria-label="Play/Pausa">▶</button>
+          <span class="vol"><button id="tv-mute" aria-label="Silenciar">🔊</button><input type="range" id="tv-vol"
+              min="0" max="1" step="0.05" value="1" aria-label="Volumen TV"></span>
+          <button id="tv-fs" aria-label="Pantalla completa">⛶</button>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="radio" class="sec">
-    <div class="sec-head">
-      <span class="logo-mini"><img src="img/logo-radio.png" alt="" onerror="this.parentNode.classList.add('sin-logo')"><em>RADIO</em></span>
-      <h2>Radio en Vivo</h2><span class="envivo" id="radio-badge"><i></i>RADIO EN VIVO</span>
-    </div>
-    <div class="radio">
-      <canvas id="viz"></canvas>
-      <div class="viz-modos" id="viz-modos" role="group" aria-label="Estilo del visualizador"></div>
-      <p class="viz-info" id="viz-info" aria-live="polite"></p>
-      <div class="radio-bar">
-        <button class="btn redondo" id="radio-pp" aria-label="Reproducir radio">▶</button>
-        <div><strong id="radio-nombre">Radio Grupo HM</strong><small id="radio-estado">Pulsa play para escuchar</small></div>
-        <span class="vol"><button id="radio-mute" aria-label="Silenciar">🔊</button><input type="range" id="radio-vol" min="0" max="1" step="0.05" value="0.8" aria-label="Volumen radio"></span>
+    <section id="radio" class="sec">
+      <div class="sec-head">
+        <span class="logo-mini"><img src="img/logo-radio.png" alt=""
+            onerror="this.parentNode.classList.add('sin-logo')"><em>RADIO</em></span>
+        <h2>Radio en Vivo</h2><span class="envivo" id="radio-badge"><i></i>RADIO EN VIVO</span>
       </div>
-      <audio id="audio" preload="none"></audio>
+      <div class="radio">
+        <canvas id="viz"></canvas>
+        <div class="viz-modos" id="viz-modos" role="group" aria-label="Estilo del visualizador"></div>
+        <p class="viz-info" id="viz-info" aria-live="polite"></p>
+        <div class="radio-bar">
+          <button class="btn redondo" id="radio-pp" aria-label="Reproducir radio">▶</button>
+          <div><strong id="radio-nombre">Radio Grupo HM</strong><small id="radio-estado">Pulsa play para
+              escuchar</small></div>
+          <span class="vol"><button id="radio-mute" aria-label="Silenciar">🔊</button><input type="range" id="radio-vol"
+              min="0" max="1" step="0.05" value="0.8" aria-label="Volumen radio"></span>
+        </div>
+        <audio id="audio" preload="none"></audio>
+      </div>
+    </section>
+
+    <section id="videos" class="sec">
+      <div class="sec-head">
+        <h2>Videos Recientes / Lo Último</h2>
+      </div>
+      <div class="grid" id="videos-grid"></div>
+    </section>
+
+    <section id="redes" class="sec">
+      <div class="sec-head">
+        <h2>Redes Sociales</h2>
+      </div>
+      <div class="redes" id="redes-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo"><img src="img/logo-grupohm.png" alt="Grupo HM"
+        onerror="this.parentNode.classList.add('sin-logo')"><span class="logo-texto">GRUPO <b>HM</b></span></div>
+    <p id="copy"></p>
+    <nav><a href="#tv">TV</a><a href="#radio">Radio</a><a href="#videos">Videos</a><a href="#redes">Redes</a><a
+        href="#inicio">Subir ↑</a></nav>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-in"><button id="modal-x" aria-label="Cerrar">✕</button>
+      <div id="modal-body"></div><a id="modal-link" class="btn ghost" target="_blank" rel="noopener">Abrir en la red
+        original</a>
     </div>
-  </section>
+  </div>
 
-  <section id="videos" class="sec">
-    <div class="sec-head"><h2>Videos Recientes / Lo Último</h2></div>
-    <div class="grid" id="videos-grid"></div>
-  </section>
-
-  <section id="redes" class="sec">
-    <div class="sec-head"><h2>Redes Sociales</h2></div>
-    <div class="redes" id="redes-grid"></div>
-  </section>
-</main>
-
-<footer>
-  <div class="logo"><img src="img/logo-grupohm.png" alt="Grupo HM" onerror="this.parentNode.classList.add('sin-logo')"><span class="logo-texto">GRUPO <b>HM</b></span></div>
-  <p id="copy"></p>
-  <nav><a href="#tv">TV</a><a href="#radio">Radio</a><a href="#videos">Videos</a><a href="#redes">Redes</a><a href="#inicio">Subir ↑</a></nav>
-</footer>
-
-<div class="modal" id="modal" hidden>
-  <div class="modal-in"><button id="modal-x" aria-label="Cerrar">✕</button><div id="modal-body"></div><a id="modal-link" class="btn ghost" target="_blank" rel="noopener">Abrir en la red original</a></div>
-</div>
-
-<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
-<script src="js/config.js"></script>
-<script src="js/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
 </body>
+
 </html>
